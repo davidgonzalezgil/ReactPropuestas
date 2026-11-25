@@ -152,7 +152,7 @@ type estado = "pendiente" | "enviado" | "entregado"
 // - Crea un objeto llamado pedido1 con esos datos (inventados).
 const pedido1: Pedido = {
     id: "PED-001",
-    cliente: "Uxía mi amor",
+    cliente: "David",
     productosPrincipales: ["Teclado", 2],
     datosEnvio: {
         direccion: "Calle Hispanidad, 12",

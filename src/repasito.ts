@@ -125,3 +125,48 @@ const configuracion = {
 
 const temaActual = configuracion.perfil?.tema?? "modo claro"
 console.log(temaActual)
+
+// Tipa correctamente un Pedido de una tienda online:
+// - Tiene id (puede ser número o texto) y cliente (texto).
+interface Pedido {
+    id: number | string,
+    cliente: string,
+    datosEnvio: DatosEnvio,
+    estado: estado,
+    productosPrincipales: productosPrincipales
+}
+
+// - Tiene una tupla con los 2 productos principales: [nombreProducto, cantidad] (ej: ["Teclado", 2]).
+type productosPrincipales = [string, number] 
+
+// - Tiene datos de envío (opcional): direccion (texto), codigoPostal (número) y notas (opcional, texto).
+interface DatosEnvio {
+    direccion: string,
+    codigoPostal: number,
+    notas?: string
+}
+// - Tiene un estado que solo puede ser: "pendiente", "enviado" o "entregado".
+type estado = "pendiente" | "enviado" | "entregado"
+
+
+// - Crea un objeto llamado pedido1 con esos datos (inventados).
+const pedido1: Pedido = {
+    id: "PED-001",
+    cliente: "Uxía mi amor",
+    productosPrincipales: ["Teclado", 2],
+    datosEnvio: {
+        direccion: "Calle Hispanidad, 12",
+        codigoPostal: 36206,
+        notas: "Entregar cuando este mi novia en casa"
+    },
+
+    estado: "enviado"
+}
+// - Muestra por pantalla las notas del envío de pedido1.
+console.log(pedido1.datosEnvio.notas)
+// - En caso de no tener notas establecidas (o no tener datos de envío), muestra "Sin notas adicionales".
+const notasPedido: string = pedido1.datosEnvio?.notas?? "Sin notas adicionales"
+console.log(notasPedido)
+// - No debe haber ningún error de tipos ni de linter.
+
+

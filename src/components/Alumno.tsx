@@ -1,4 +1,4 @@
-function Alumno({ nombre, edad }) { 
+export default function Alumno({ nombre, edad }: AlumnoProps) { 
   return (
     <div>
       <h2>Soy un alumno</h2>
@@ -8,4 +8,8 @@ function Alumno({ nombre, edad }) {
   )
 }
 
-export default Alumno
+interface AlumnoProps {
+  nombre:string,
+  edad:number
+}
+

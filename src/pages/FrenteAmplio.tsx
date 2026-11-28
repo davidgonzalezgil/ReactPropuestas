@@ -15,7 +15,7 @@ export default function FrenteAmplio() {
       <PartidoCard
         nombrePartido="Frente Amplio"
         imagenUrl="/politicos/colauujpg.jpg"
-        lider="Candidatura Frente Amplio"
+        lider="Ada Colau"
         colorAcento="border-purple-600"
         propuestas={propuestas}
       />

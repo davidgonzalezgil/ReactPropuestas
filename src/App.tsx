@@ -6,30 +6,78 @@ import { PP } from './pages/PP'
 import FrenteAmplio from './pages/FrenteAmplio'
 
 function App() {
+  const partidos = [
+    {
+      nombre: 'PSOE',
+      ruta: '/psoe',
+      borde: 'border-red-600 hover:border-red-500',
+      textoHover: 'group-hover:text-red-400',
+    },
+    {
+      nombre: 'VOX',
+      ruta: '/vox',
+      borde: 'border-green-600 hover:border-green-500',
+      textoHover: 'group-hover:text-green-400',
+    },
+    {
+      nombre: 'PP',
+      ruta: '/pp',
+      borde: 'border-blue-600 hover:border-blue-500',
+      textoHover: 'group-hover:text-blue-400',
+    },
+    {
+      nombre: 'Frente Amplio',
+      ruta: '/frenteamplio',
+      borde: 'border-orange-500 hover:border-orange-400',
+      textoHover: 'group-hover:text-orange-400',
+    },
+  ]
+
   return (
     <>
-      <nav className="flex justify-center items-center gap-6 p-4 border-b border-gray-200 dark:border-zinc-800">
-  <Link to="/psoe" className="font-semibold hover:text-red-500 transition-colors">
-    PSOE
-  </Link>
-  <Link to="/vox" className="font-semibold hover:text-green-500 transition-colors">
-    VOX
-  </Link>
-  <Link to="/pp" className="font-semibold hover:text-blue-500 transition-colors">
-    PP
-  </Link>
-  <Link to="/frenteamplio" className="font-semibold hover:text-orange-500 transition-colors">
-    Frente Amplio
-  </Link>
-</nav>
+      <nav className="flex justify-center items-center p-4 border-b border-stone-200 dark:border-slate-800">
+        <Link
+          to="/"
+          className="font-medium text-stone-700 dark:text-stone-200 hover:text-amber-300 transition-colors"
+        >
+          Inicio
+        </Link>
+      </nav>
 
-      <main className="px-4">
-        <h1 className="text-blue-700 text-5xl font-bold my-8">Propuestas Electorales</h1>
+      <main className="px-4 flex-1">
+        <h1 className="text-stone-900 dark:text-stone-100 text-4xl sm:text-5xl font-bold tracking-tight my-8">
+          Propuestas Electorales
+        </h1>
 
         <Routes>
           <Route
             path="/"
-            element={<p className="text-gray-500">Pulsa en un partido político para ver sus propuestas.</p>}
+            element={
+              <div className="max-w-3xl mx-auto mt-10">
+                <p className="text-stone-600 dark:text-stone-400 mb-8 text-base">
+                  Selecciona una formación política para consultar el resumen de su programa:
+                </p>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  {partidos.map((partido) => (
+                    <Link
+                      key={partido.ruta}
+                      to={partido.ruta}
+                      className={`group h-44 bg-white/95 dark:bg-slate-900/80 backdrop-blur-md rounded-2xl border-2 ${partido.borde} shadow-xl shadow-black/30 flex flex-col items-center justify-center p-6 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-2xl`}
+                    >
+                      <span
+                        className={`text-3xl font-bold text-stone-900 dark:text-stone-100 transition-colors ${partido.textoHover}`}
+                      >
+                        {partido.nombre}
+                      </span>
+                      <span className="text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400 mt-3 group-hover:text-stone-200 transition-colors">
+                        Ver propuestas →
+                      </span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            }
           />
           <Route path="/psoe" element={<PSOE />} />
           <Route path="/vox" element={<VOX />} />

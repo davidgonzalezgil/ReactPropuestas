@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  --text: #475569;
-  --text-h: #0f172a;
-  --border: rgba(148, 163, 184, 0.25);
+  --text: #44403c;
+  --text-h: #1c1917;
+  --border: rgba(168, 162, 158, 0.25);
 
   --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --heading: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -19,8 +19,8 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --text: #cbd5e1;
-    --text-h: #f8fafc;
+    --text: #d6d3d1;
+    --text-h: #f5f5f4;
     --border: rgba(255, 255, 255, 0.1);
   }
 }
@@ -29,21 +29,19 @@
   body {
     margin: 0;
     min-height: 100svh;
-    /* Fondo degradado moderno para modo claro */
-    background-color: #f8fafc;
+    background-color: #fafaf9;
     background-image: 
-      radial-gradient(at 50% 0%, rgba(59, 130, 246, 0.14) 0px, transparent 60%),
-      radial-gradient(at 100% 100%, rgba(99, 102, 241, 0.1) 0px, transparent 50%);
+      radial-gradient(at 50% 0%, rgba(59, 130, 246, 0.1) 0px, transparent 60%),
+      radial-gradient(at 100% 100%, rgba(99, 102, 241, 0.08) 0px, transparent 50%);
     background-attachment: fixed;
   }
 
   @media (prefers-color-scheme: dark) {
     body {
-      /* Fondo degradado profundo y elegante para modo oscuro */
       background-color: #090d16;
       background-image: 
-        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(37, 99, 235, 0.28), transparent),
-        radial-gradient(circle at 85% 85%, rgba(79, 70, 229, 0.15), transparent 45%),
+        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(37, 99, 235, 0.25), transparent),
+        radial-gradient(circle at 85% 85%, rgba(79, 70, 229, 0.14), transparent 45%),
         linear-gradient(180deg, #0b1120 0%, #060911 100%);
       background-attachment: fixed;
     }

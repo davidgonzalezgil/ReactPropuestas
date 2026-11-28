@@ -6,33 +6,6 @@ import { PP } from './pages/PP'
 import FrenteAmplio from './pages/FrenteAmplio'
 
 function App() {
-  const partidos = [
-    {
-      nombre: 'PSOE',
-      ruta: '/psoe',
-      borde: 'border-red-600 hover:border-red-500',
-      textoHover: 'group-hover:text-red-400',
-    },
-    {
-      nombre: 'VOX',
-      ruta: '/vox',
-      borde: 'border-green-600 hover:border-green-500',
-      textoHover: 'group-hover:text-green-400',
-    },
-    {
-      nombre: 'PP',
-      ruta: '/pp',
-      borde: 'border-blue-600 hover:border-blue-500',
-      textoHover: 'group-hover:text-blue-400',
-    },
-    {
-      nombre: 'Frente Amplio',
-      ruta: '/frenteamplio',
-      borde: 'border-orange-500 hover:border-orange-400',
-      textoHover: 'group-hover:text-orange-400',
-    },
-  ]
-
   return (
     <>
       <nav className="flex justify-center items-center p-4 border-b border-stone-200 dark:border-slate-800">
@@ -59,22 +32,53 @@ function App() {
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                  {partidos.map((partido) => (
-                    <Link
-                      key={partido.ruta}
-                      to={partido.ruta}
-                      className={`group h-44 bg-white/95 dark:bg-slate-900/80 backdrop-blur-md rounded-2xl border-2 ${partido.borde} shadow-xl shadow-black/30 flex flex-col items-center justify-center p-6 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-2xl`}
-                    >
-                      <span
-                        className={`text-3xl font-bold text-stone-900 dark:text-stone-100 transition-colors ${partido.textoHover}`}
-                      >
-                        {partido.nombre}
-                      </span>
-                      <span className="text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400 mt-3 group-hover:text-stone-200 transition-colors">
-                        Ver propuestas →
-                      </span>
-                    </Link>
-                  ))}
+                  <Link
+                    to="/psoe"
+                    className="group h-44 bg-white/95 dark:bg-slate-900/80 backdrop-blur-md rounded-2xl border-2 border-red-600 hover:border-red-500 shadow-xl shadow-black/30 flex flex-col items-center justify-center p-6 transition-all duration-300 hover:-translate-y-1.5"
+                  >
+                    <span className="text-3xl font-bold text-stone-900 dark:text-stone-100 group-hover:text-red-400 transition-colors">
+                      PSOE
+                    </span>
+                    <span className="text-xs uppercase tracking-widest text-stone-400 mt-3">
+                      Ver propuestas →
+                    </span>
+                  </Link>
+
+                  <Link
+                    to="/vox"
+                    className="group h-44 bg-white/95 dark:bg-slate-900/80 backdrop-blur-md rounded-2xl border-2 border-green-600 hover:border-green-500 shadow-xl shadow-black/30 flex flex-col items-center justify-center p-6 transition-all duration-300 hover:-translate-y-1.5"
+                  >
+                    <span className="text-3xl font-bold text-stone-900 dark:text-stone-100 group-hover:text-green-400 transition-colors">
+                      VOX
+                    </span>
+                    <span className="text-xs uppercase tracking-widest text-stone-400 mt-3">
+                      Ver propuestas →
+                    </span>
+                  </Link>
+
+                  <Link
+                    to="/pp"
+                    className="group h-44 bg-white/95 dark:bg-slate-900/80 backdrop-blur-md rounded-2xl border-2 border-blue-600 hover:border-blue-500 shadow-xl shadow-black/30 flex flex-col items-center justify-center p-6 transition-all duration-300 hover:-translate-y-1.5"
+                  >
+                    <span className="text-3xl font-bold text-stone-900 dark:text-stone-100 group-hover:text-blue-400 transition-colors">
+                      PP
+                    </span>
+                    <span className="text-xs uppercase tracking-widest text-stone-400 mt-3">
+                      Ver propuestas →
+                    </span>
+                  </Link>
+
+                  <Link
+                    to="/frenteamplio"
+                    className="group h-44 bg-white/95 dark:bg-slate-900/80 backdrop-blur-md rounded-2xl border-2 border-orange-500 hover:border-orange-400 shadow-xl shadow-black/30 flex flex-col items-center justify-center p-6 transition-all duration-300 hover:-translate-y-1.5"
+                  >
+                    <span className="text-3xl font-bold text-stone-900 dark:text-stone-100 group-hover:text-orange-400 transition-colors">
+                      Frente Amplio
+                    </span>
+                    <span className="text-xs uppercase tracking-widest text-stone-400 mt-3">
+                      Ver propuestas →
+                    </span>
+                  </Link>
                 </div>
               </div>
             }

@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+.naranja {
+  background-color: orange;
+  color: black;
+  padding: 16px 32px;
+}
+
 .counter {
   font-size: 16px;
   padding: 5px 10px;

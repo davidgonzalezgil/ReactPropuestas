@@ -1,92 +1,69 @@
 import { Route, Routes, Link } from 'react-router'
-import './App.css'
 import PSOE from './pages/PSOE'
 import VOX from './pages/VOX'
 import { PP } from './pages/PP'
 import FrenteAmplio from './pages/FrenteAmplio'
+import { Contactos } from './pages/Contactos'
+import { Productos } from './pages/Productos'
+import Eje01 from './pages/Eje01'
+import Eje02 from './pages/Eje02'
+import Eje03 from './pages/Eje03'
+import Eje04 from './pages/Eje04'
+import Eje05 from './pages/Eje05'
+import Eje06 from './pages/Eje06'
+import Eje07 from './pages/Eje07'
+import Eje08 from './pages/Eje08'
+import Eje09 from './pages/Eje09'
+import Eje10 from './pages/Eje10'
+import Eje11 from './pages/Eje11'
+import Eje12 from './pages/Eje12'
 
 function App() {
   return (
     <>
-      <nav className="flex justify-center items-center p-4 border-b border-stone-200 dark:border-slate-800">
-        <Link
-          to="/"
-          className="font-medium text-stone-700 dark:text-stone-200 hover:text-amber-300 transition-colors"
-        >
-          Inicio
-        </Link>
+      <nav className="flex flex-wrap justify-center items-center gap-6 p-4">
+        <Link to="/psoe">PSOE</Link>
+        <Link to="/vox">VOX</Link>
+        <Link to="/pp">PP</Link>
+        <Link to="/frenteamplio">FrenteAmplio</Link>
+        <Link to="/contactos">Contactos</Link>
+        <Link to="/productos">Productos</Link>
+        <Link to="/eje01">Eje01</Link>
+        <Link to="/eje02">Eje02</Link>
+        <Link to="/eje03">Eje03</Link>
+        <Link to="/eje04">Eje04</Link>
+        <Link to="/eje05">Eje05</Link>
+        <Link to="/eje06">Eje06</Link>
+        <Link to="/eje07">Eje07</Link>
+        <Link to="/eje08">Eje08</Link>
+        <Link to="/eje09">Eje09</Link>
+        <Link to="/eje10">Eje10</Link>
+        <Link to="/eje11">Eje11</Link>
+        <Link to="/eje12">Eje12</Link>
       </nav>
 
-      <main className="px-4 flex-1">
-        <h1 className="text-stone-900 dark:text-stone-100 text-4xl sm:text-5xl font-bold tracking-tight my-8">
-          Propuestas Electorales
-        </h1>
+      <main className="text-center">
+        <h1 className="text-blue-700 text-5xl font-bold my-8">React</h1>
 
         <Routes>
-          <Route
-            path="/"
-            element={
-              <div className="max-w-3xl mx-auto mt-10">
-                <p className="text-stone-600 dark:text-stone-400 mb-8 text-base">
-                  Selecciona una formación política para consultar el resumen de su programa:
-                </p>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                  <Link
-                    to="/psoe"
-                    className="group h-44 bg-white/95 dark:bg-slate-900/80 backdrop-blur-md rounded-2xl border-2 border-red-600 hover:border-red-500 shadow-xl shadow-black/30 flex flex-col items-center justify-center p-6 transition-all duration-300 hover:-translate-y-1.5"
-                  >
-                    <span className="text-3xl font-bold text-stone-900 dark:text-stone-100 group-hover:text-red-400 transition-colors">
-                      PSOE
-                    </span>
-                    <span className="text-xs uppercase tracking-widest text-stone-400 mt-3">
-                      Ver propuestas →
-                    </span>
-                  </Link>
-
-                  <Link
-                    to="/vox"
-                    className="group h-44 bg-white/95 dark:bg-slate-900/80 backdrop-blur-md rounded-2xl border-2 border-green-600 hover:border-green-500 shadow-xl shadow-black/30 flex flex-col items-center justify-center p-6 transition-all duration-300 hover:-translate-y-1.5"
-                  >
-                    <span className="text-3xl font-bold text-stone-900 dark:text-stone-100 group-hover:text-green-400 transition-colors">
-                      VOX
-                    </span>
-                    <span className="text-xs uppercase tracking-widest text-stone-400 mt-3">
-                      Ver propuestas →
-                    </span>
-                  </Link>
-
-                  <Link
-                    to="/pp"
-                    className="group h-44 bg-white/95 dark:bg-slate-900/80 backdrop-blur-md rounded-2xl border-2 border-blue-600 hover:border-blue-500 shadow-xl shadow-black/30 flex flex-col items-center justify-center p-6 transition-all duration-300 hover:-translate-y-1.5"
-                  >
-                    <span className="text-3xl font-bold text-stone-900 dark:text-stone-100 group-hover:text-blue-400 transition-colors">
-                      PP
-                    </span>
-                    <span className="text-xs uppercase tracking-widest text-stone-400 mt-3">
-                      Ver propuestas →
-                    </span>
-                  </Link>
-
-                  <Link
-                    to="/frenteamplio"
-                    className="group h-44 bg-white/95 dark:bg-slate-900/80 backdrop-blur-md rounded-2xl border-2 border-orange-500 hover:border-orange-400 shadow-xl shadow-black/30 flex flex-col items-center justify-center p-6 transition-all duration-300 hover:-translate-y-1.5"
-                  >
-                    <span className="text-3xl font-bold text-stone-900 dark:text-stone-100 group-hover:text-orange-400 transition-colors">
-                      Frente Amplio
-                    </span>
-                    <span className="text-xs uppercase tracking-widest text-stone-400 mt-3">
-                      Ver propuestas →
-                    </span>
-                  </Link>
-                </div>
-              </div>
-            }
-          />
           <Route path="/psoe" element={<PSOE />} />
           <Route path="/vox" element={<VOX />} />
           <Route path="/pp" element={<PP />} />
           <Route path="/frenteamplio" element={<FrenteAmplio />} />
+          <Route path="/contactos" element={<Contactos />} />
+          <Route path="/productos" element={<Productos />} />
+          <Route path="/eje01" element={<Eje01 />} />
+          <Route path="/eje02" element={<Eje02 />} />
+          <Route path="/eje03" element={<Eje03 />} />
+          <Route path="/eje04" element={<Eje04 />} />
+          <Route path="/eje05" element={<Eje05 />} />
+          <Route path="/eje06" element={<Eje06 />} />
+          <Route path="/eje07" element={<Eje07 />} />
+          <Route path="/eje08" element={<Eje08 />} />
+          <Route path="/eje09" element={<Eje09 />} />
+          <Route path="/eje10" element={<Eje10 />} />
+          <Route path="/eje11" element={<Eje11 />} />
+          <Route path="/eje12" element={<Eje12 />} />
         </Routes>
       </main>
     </>

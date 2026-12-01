@@ -1,3 +1,7 @@
-export default function Eje12 () {
+function MiComponente() {
+    return <div>Hola</div>
+}
 
+export default function Eje12 () {
+    return <MiComponente />
 }

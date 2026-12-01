@@ -17,11 +17,12 @@ import Eje09 from './pages/Eje09'
 import Eje10 from './pages/Eje10'
 import Eje11 from './pages/Eje11'
 import Eje12 from './pages/Eje12'
+import Eje09_ejercicio from './pages/Eje09_ejercicio'
 
 function App() {
   return (
     <>
-      <nav className="flex flex-wrap justify-center items-center gap-6 p-4">
+      <nav className="flex flex-nowrap items-center gap-3 overflow-x-auto whitespace-nowrap border-b-2 border-white px-4 py-4 text-sm">
         <Link to="/psoe">PSOE</Link>
         <Link to="/vox">VOX</Link>
         <Link to="/pp">PP</Link>
@@ -37,6 +38,7 @@ function App() {
         <Link to="/eje07">Eje07</Link>
         <Link to="/eje08">Eje08</Link>
         <Link to="/eje09">Eje09</Link>
+        <Link to="/eje09_ejercicio">Eje09_ejercicio</Link>
         <Link to="/eje10">Eje10</Link>
         <Link to="/eje11">Eje11</Link>
         <Link to="/eje12">Eje12</Link>
@@ -61,6 +63,7 @@ function App() {
           <Route path="/eje07" element={<Eje07 />} />
           <Route path="/eje08" element={<Eje08 />} />
           <Route path="/eje09" element={<Eje09 />} />
+          <Route path="/eje09_ejercicio" element={<Eje09_ejercicio />} />
           <Route path="/eje10" element={<Eje10 />} />
           <Route path="/eje11" element={<Eje11 />} />
           <Route path="/eje12" element={<Eje12 />} />

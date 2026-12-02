@@ -17,6 +17,12 @@ import Eje09 from './pages/Eje09'
 import Eje10 from './pages/Eje10'
 import Eje11 from './pages/Eje11'
 import Eje12 from './pages/Eje12'
+import Eje13 from './pages/Eje13'
+import Eje14 from './pages/Eje14'
+import Eje15 from './pages/Eje15'
+import Eje16 from './pages/Eje16'
+import Eje17 from './pages/Eje17'
+import Eje18 from './pages/Eje18'
 import Eje09_ejercicio from './pages/Eje09_ejercicio'
 
 function App() {
@@ -42,6 +48,13 @@ function App() {
         <Link to="/eje10">Eje10</Link>
         <Link to="/eje11">Eje11</Link>
         <Link to="/eje12">Eje12</Link>
+        <Link to="/eje13">Eje13</Link>
+        <Link to="/eje14">Eje14</Link>
+        <Link to="/eje15">Eje15</Link>
+        <Link to="/eje16">Eje16</Link>
+        <Link to="/eje17">Eje17</Link>
+        <Link to="/eje18">Eje18</Link>
+
       </nav>
 
       <main className="text-center">
@@ -67,6 +80,12 @@ function App() {
           <Route path="/eje10" element={<Eje10 />} />
           <Route path="/eje11" element={<Eje11 />} />
           <Route path="/eje12" element={<Eje12 />} />
+          <Route path="/eje13" element={<Eje13 />} />
+          <Route path="/eje14" element={<Eje14 />} />
+          <Route path="/eje15" element={<Eje15 />} />
+          <Route path="/eje16" element={<Eje16 />} />
+          <Route path="/eje17" element={<Eje17 />} />
+          <Route path="/eje18" element={<Eje18 />} />
         </Routes>
       </main>
     </>
